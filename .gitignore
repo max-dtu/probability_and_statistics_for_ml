@@ -3,3 +3,4 @@ venv
 *.png
 .agents/AGENTS.md
 implementation_plan.md
+__pycache__
